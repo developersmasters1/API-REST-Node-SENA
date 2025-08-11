@@ -1,0 +1,28 @@
+
+###
+GET http://localhost:3000/productos
+
+###
+GET http://localhost:3000/books/4
+
+###
+POST http://localhost:3000/productos/
+Content-Type: application/json
+
+{
+    "referencia": "7000",
+    "nombre": "Silla de Oficina",
+    "valor": 500000,
+    "imagen": "https://example.com/silla.jpg"
+}
+
+###
+PUT http://localhost:3000/productos/7
+Content-Type: application/json
+
+{
+    "valor": 550000
+}
+
+###
+DELETE http://localhost:3000/productos/7
